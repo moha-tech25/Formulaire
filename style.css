@@ -1,0 +1,166 @@
+ /* Reset et styles de base */
+        * {
+            box-sizing: border-box;
+            padding: 0;
+            margin: 0;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f5f5f5;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .formulaire {
+            width: 100%;
+            max-width: 500px;
+            padding: 30px 20px;
+            background-color: #33004B;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+        }
+
+        .formulaire span {
+            color: white;
+            font-size: 24px;
+            font-weight: bold;
+            text-align: center;
+            display: block;
+            margin-bottom: 25px;
+        }
+
+        .form {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .input-group {
+            display: flex;
+            align-items: center;
+            background-color: rgb(87, 12, 105);
+            border-radius: 5px;
+            padding: 12px 15px;
+            gap: 10px;
+        }
+
+        .input-group i {
+            background-color: white;
+            color: #8F298F;
+            border-radius: 50%;
+            padding: 8px;
+            min-width: 36px;
+            text-align: center;
+        }
+
+        .input-group input {
+            width: 100%;
+            background-color: transparent;
+            border: none;
+            outline: none;
+            color: white;
+            font-size: 16px;
+        }
+
+        .input-group input::placeholder {
+            color: rgba(255, 255, 255, 0.7);
+        }
+
+        .checkbox-group {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            padding: 0 5px;
+        }
+
+        .checkbox-item {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .checkbox-item label {
+            color: white;
+            font-size: 14px;
+        }
+
+        input[type="checkbox"] {
+            appearance: none;
+            width: 20px;
+            height: 20px;
+            border-radius: 50%;
+            background-color: #8F298F;
+            cursor: pointer;
+            position: relative;
+        }
+
+        input[type="checkbox"]:checked::after {
+            content: "✓";
+            color: white;
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        .register-btn {
+            text-align: center;
+            margin-top: 10px;
+        }
+
+        .register-btn input {
+            background-color: #8F298F;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            padding: 12px 30px;
+            font-size: 18px;
+            font-weight: bold;
+            letter-spacing: 2px;
+            cursor: pointer;
+            width: 100%;
+            transition: background-color 0.3s;
+        }
+
+        .register-btn input:hover {
+            background-color: #a53ca5;
+        }
+
+        /* Media Queries pour le responsive */
+        @media (min-width: 480px) {
+            .checkbox-group {
+                flex-direction: row;
+                justify-content: space-between;
+            }
+        }
+
+        @media (min-width: 768px) {
+            .formulaire {
+                padding: 40px 30px;
+            }
+            
+            .formulaire span {
+                font-size: 28px;
+            }
+            
+            .input-group {
+                padding: 15px 20px;
+            }
+            
+            .register-btn input {
+                padding: 15px 40px;
+                font-size: 20px;
+            }
+        }
+
+        @media (min-width: 1024px) {
+            .formulaire {
+                max-width: 600px;
+            }
+        }
